@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#C51B1B</color>
+    <color name="cinza">#662E2C2C</color>
+    <color name="cinza2">#898585</color>
+    <color name="cinza3">#494747</color>
+    <color name="card">#141414</color>
+    <color name="campo">#1E1E1E</color>
+    <color name="borda">#2A2A2A</color>
+    <color name="red_Dark">#3D1A22</color>
+    <color name="fundo_Principal">#040303</color>
+    <color name="aaaa">#000000</color>
+</resources>
